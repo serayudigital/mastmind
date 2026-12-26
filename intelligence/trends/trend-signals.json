@@ -1,0 +1,15 @@
+{
+  "layer": "trends",
+  "question": "Which signals can a team observe by hand, without scraping?",
+  "rules": [
+    "Observe your local and federated timelines; never scrape or harvest handles",
+    "A trend is worth joining only inside your pillars and instance norms",
+    "Decay is real in a chronological timeline; late and forced reads as forced",
+    "Count by hand, date the observation, distrust single sightings"
+  ],
+  "signals": [
+    "hashtags recurring in your local timeline",
+    "questions newcomers ask in replies",
+    "instance announcements and rule changes"
+  ]
+}

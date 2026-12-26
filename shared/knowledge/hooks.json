@@ -1,0 +1,29 @@
+{
+  "families": [
+    {
+      "example": "The kiln cracked again. Third shelf this month.",
+      "name": "plain-observation",
+      "shape": "A true small thing, named plainly, no warm-up"
+    },
+    {
+      "example": "Glaze people: do you fire cone 6 or cone 10, and why?",
+      "name": "question",
+      "shape": "One question a niche reader can answer from experience"
+    },
+    {
+      "example": "Fired 40 mugs this week. 31 survived. Here is the log.",
+      "name": "number",
+      "shape": "A counted number the team can stand behind"
+    },
+    {
+      "example": "I priced the seconds shelf wrong for a year.",
+      "name": "confession",
+      "shape": "The honest small failure first, lesson after"
+    },
+    {
+      "example": "Our firing log template, free. It is the sheet behind every post here.",
+      "name": "link-with-context",
+      "shape": "A link plus the one reason a reader should open it"
+    }
+  ]
+}

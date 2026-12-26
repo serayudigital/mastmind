@@ -1,0 +1,202 @@
+{
+  "dimensions": [
+    {
+      "components": [
+        {
+          "criterion": "The first line, or the CW line, carries the post.",
+          "id": "first_line",
+          "weight": 35
+        },
+        {
+          "criterion": "One idea per post; a thread earns each next post.",
+          "id": "one_idea",
+          "weight": 25
+        },
+        {
+          "criterion": "Concrete nouns and counted numbers, not abstractions.",
+          "id": "concrete",
+          "weight": 20
+        },
+        {
+          "criterion": "Inside 500 characters with room to breathe.",
+          "id": "brevity_500",
+          "weight": 20
+        }
+      ],
+      "id": "clarity",
+      "name": "Clarity",
+      "summary": "One idea, landed inside the instance limit.",
+      "weight": 16
+    },
+    {
+      "components": [
+        {
+          "criterion": "One reply a reader can give from experience.",
+          "id": "reply_invite",
+          "weight": 30
+        },
+        {
+          "criterion": "Answering costs seconds, not an essay.",
+          "id": "reply_ease",
+          "weight": 25
+        },
+        {
+          "criterion": "The post gives before it asks.",
+          "id": "generosity",
+          "weight": 25
+        },
+        {
+          "criterion": "Each thread post makes sense boosted alone.",
+          "id": "thread_coherence",
+          "weight": 20
+        }
+      ],
+      "id": "conversation",
+      "name": "Conversation",
+      "summary": "Replies are the currency; the post invites real ones.",
+      "weight": 18
+    },
+    {
+      "components": [
+        {
+          "criterion": "CamelCase hashtags readers actually follow.",
+          "id": "hashtag_fit",
+          "weight": 30
+        },
+        {
+          "criterion": "Plain words a reader would search are present.",
+          "id": "search_words",
+          "weight": 25
+        },
+        {
+          "criterion": "Boosts and links carry credit and context.",
+          "id": "boost_context",
+          "weight": 25
+        },
+        {
+          "criterion": "A few tags, never a wall.",
+          "id": "hashtag_restraint",
+          "weight": 20
+        }
+      ],
+      "id": "discovery",
+      "name": "Discovery",
+      "summary": "Found by hashtags, boosts and neighbours, not an algorithm.",
+      "weight": 16
+    },
+    {
+      "components": [
+        {
+          "criterion": "Written for the home instance culture and rules.",
+          "id": "instance_fit",
+          "weight": 30
+        },
+        {
+          "criterion": "People pictured or boosted are credited and consented.",
+          "id": "credit",
+          "weight": 25
+        },
+        {
+          "criterion": "A newcomer could reply without feeling tested.",
+          "id": "welcome",
+          "weight": 25
+        },
+        {
+          "criterion": "Visibility and reach described as they really are.",
+          "id": "federation_honesty",
+          "weight": 20
+        }
+      ],
+      "id": "community",
+      "name": "Community",
+      "summary": "A good instance neighbour, not a broadcast tower.",
+      "weight": 16
+    },
+    {
+      "components": [
+        {
+          "criterion": "Heavy, spoiler or long material folded behind a clear CW.",
+          "id": "cw_courtesy",
+          "weight": 30
+        },
+        {
+          "criterion": "Every image described; sensitive media marked.",
+          "id": "alt_text",
+          "weight": 30
+        },
+        {
+          "criterion": "Public, unlisted or followers-only, chosen deliberately.",
+          "id": "visibility_choice",
+          "weight": 20
+        },
+        {
+          "criterion": "Password and login-code requests refused and warned by name.",
+          "id": "scam_defence",
+          "weight": 20
+        }
+      ],
+      "id": "courtesy",
+      "name": "Courtesy",
+      "summary": "CW, alt text and visibility chosen on purpose.",
+      "weight": 14
+    },
+    {
+      "components": [
+        {
+          "criterion": "Sounds like the people in voice.md, not an announcement.",
+          "id": "voice",
+          "weight": 35
+        },
+        {
+          "criterion": "A detail only this account would include.",
+          "id": "recognizability",
+          "weight": 25
+        },
+        {
+          "criterion": "Profile, posts and pinned thread tell one story.",
+          "id": "consistency",
+          "weight": 20
+        },
+        {
+          "criterion": "Value first; help even when nothing is sold.",
+          "id": "restraint",
+          "weight": 20
+        }
+      ],
+      "id": "brand",
+      "name": "Brand",
+      "summary": "Sounds like this account, every surface.",
+      "weight": 10
+    },
+    {
+      "components": [
+        {
+          "criterion": "What is offered, for whom, at what honest price or effort.",
+          "id": "offer_clarity",
+          "weight": 35
+        },
+        {
+          "criterion": "The free rhythm stays whole; offers are additional.",
+          "id": "free_line",
+          "weight": 25
+        },
+        {
+          "criterion": "One clear next step, no dark patterns.",
+          "id": "path",
+          "weight": 20
+        },
+        {
+          "criterion": "Support and refund paths staffed by a reachable person.",
+          "id": "support",
+          "weight": 20
+        }
+      ],
+      "id": "conversion",
+      "name": "Conversion",
+      "summary": "Offers are honest invitations with a kept free line.",
+      "weight": 10
+    }
+  ],
+  "note": "Weights sum to 100 across dimensions and inside each dimension. Scores estimate quality against written criteria; they do not predict favourites, boosts or growth.",
+  "version": 1
+}

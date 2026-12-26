@@ -1,0 +1,10 @@
+{
+  "checks": [
+    "Avatar recognisable at small size, header says the niche",
+    "Display name and full handle with instance are unambiguous",
+    "Bio says who, what followers get, and how often",
+    "Profile fields verified by link-back where claimed",
+    "Pinned posts are the front door: introduction and best thread",
+    "Instance rules read, and the account visibly lives by them"
+  ]
+}

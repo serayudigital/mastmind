@@ -1,0 +1,14 @@
+{
+  "layer": "performance",
+  "question": "How are counts read back without inventing benchmarks?",
+  "rules": [
+    "Compare your rows to each other; there is no fediverse benchmark in here",
+    "Replies and boosts outweigh bare favourites",
+    "Small samples are named as small, never dressed as findings",
+    "Scores estimate draft quality; outcomes are counted, not predicted"
+  ],
+  "signals": [
+    "favourites, boosts, replies and follows per post, counted by you",
+    "score-versus-outcome reading on your own history"
+  ]
+}

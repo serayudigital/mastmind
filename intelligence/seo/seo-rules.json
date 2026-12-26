@@ -1,0 +1,14 @@
+{
+  "layer": "seo",
+  "question": "How is this account found when there is no central algorithm?",
+  "rules": [
+    "Hashtags are the road: CamelCase, followed, few",
+    "Plain search words in the post, because full-text search varies by instance",
+    "Boosts by neighbours are discovery with a name attached",
+    "A verified profile field is a name readers can check"
+  ],
+  "signals": [
+    "follows arriving after boosts or hashtag posts",
+    "tags readers quote back in replies"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "layer": "retention",
+  "question": "Why do neighbours keep this account unmuted week after week?",
+  "rules": [
+    "Retention here is conversation and courtesy, not reach",
+    "A rhythm the local timeline can predict without being flooded",
+    "CW and alt text habits are why people stay",
+    "Mute is silent feedback; count it by hand and believe it"
+  ],
+  "signals": [
+    "replies per post, by type",
+    "boosts with replies attached",
+    "unfollows after hashtag campaigns, counted by hand"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "families": [
+    "plain-observation",
+    "question",
+    "number",
+    "confession",
+    "link-with-context"
+  ],
+  "layer": "hooks",
+  "question": "What must the first line, or the CW line, carry inside 500 characters?",
+  "rules": [
+    "The idea itself, not an announcement of it",
+    "Readable in one glance in a chronological timeline",
+    "A CW summary that tells the truth about what is folded",
+    "No clickbait the payoff cannot cash"
+  ]
+}

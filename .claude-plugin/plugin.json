@@ -1,0 +1,25 @@
+{
+  "author": {
+    "name": "Serayu Digital",
+    "url": "https://github.com/serayudigital"
+  },
+  "description": "Mastodon intelligence and agent skills for Claude: a brand-memory-backed orchestrator, seven-dimension scoring for clarity, conversation, discovery, community and courtesy, posts, threads, instances, hashtags, and a quality control pipeline that runs before anything ships.",
+  "homepage": "https://github.com/serayudigital/mastmind",
+  "keywords": [
+    "mastodon",
+    "fediverse",
+    "instance",
+    "hashtag",
+    "content-warning",
+    "alt-text",
+    "moderation",
+    "creator",
+    "scoring",
+    "brand",
+    "safety"
+  ],
+  "license": "MIT",
+  "name": "mastmind",
+  "repository": "https://github.com/serayudigital/mastmind",
+  "version": "1.0.0"
+}
